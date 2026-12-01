@@ -64,7 +64,7 @@ input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(245,
 
 <main class="wrap">
 <section class="card" id="formCard">
-  <div class="card-title">Student & Unit Test Details</div>
+  <div class="card-title">Student & First Exam Details</div>
 
   <div class="field">
     <label>Student Photo *</label>
@@ -136,7 +136,7 @@ input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(245,
 </section>
 
 <section class="card hidden" id="resultCard">
-  <div class="card-title">Your School Unit Test Frame</div>
+  <div class="card-title">Your School Exam Frame</div>
   <canvas id="resultCanvas" width="1080" height="1920"></canvas>
   <div class="result-actions">
     <button class="btn primary" id="download">⬇️ Download result.png</button>
@@ -222,10 +222,9 @@ function buildSubjects(){
         </select>
         <input class="marks" type="number" min="0" step="0.5" placeholder="Marks">
         <select class="total">
-          <option value="25">Out of 25</option>
-          <option value="30">Out of 30</option>
-          <option value="40">Out of 40</option>
           <option value="50">Out of 50</option>
+		  <option value="80">Out of 80</option>
+		  <option value="100">Out of 100</option>
           <option value="other">Other</option>
         </select>
       </div>
